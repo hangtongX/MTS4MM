@@ -1,0 +1,25 @@
+embedding_size: 64
+n_layers: 2
+n_ui_layers: 2
+knn_k: 10
+cl_loss: 0.001
+
+reg_weight: [0.0001]
+learning_rate: [0.001]
+
+use_kd: True
+ema_mu: [0.995]
+kd_warmup_epochs: [10]
+kd_ramp_epochs: [10]
+kd_rank_weight: [0.1]
+kd_tau: [2.0]
+kd_eps: 1e-5
+
+kd_emb_weight: 1
+kd_emb_on_users: False
+
+tau_common: 1
+freeze_feat_emb: false
+
+hyper_parameters: ["reg_weight", "learning_rate", "ema_mu", "kd_rank_weight", "kd_tau", "kd_ramp_epochs", "kd_warmup_epochs"]
+model_params_name: 'mts4mm_'
